@@ -6,7 +6,7 @@ managed from a web console, on your own Ubuntu server, with or without internet.
 
 - **Free and open source:** GPL-3.0-or-later, no licence fee, no telemetry
 - **One-command install** on Ubuntu 24.04, 25.10 or 26.04, or a fully offline bundle
-- **Secure by default:** mandatory two-factor login, built-in certificate authority, certificate revocation, audit trail
+- **Secure by default:** two-factor login with an authenticator app, built-in certificate authority, certificate revocation, audit trail
 - **One-scan onboarding:** enroll ATAK and iTAK devices with a QR code
 - **Groups, data packages, missions, live map and video** from the browser
 - **Federation** with other Raven servers and TAK.gov TAK Servers through Federation Hub
