@@ -13,6 +13,8 @@ managed from a web console, on your own Ubuntu server, with or without internet.
 
 ### Get started
 
+**[Documentation and user guide →](https://c4-raven.github.io)**
+
 | Repo | What it is |
 | --- | --- |
 | [c4raven-server-setup](https://github.com/C4-Raven/c4raven-server-setup) | **Start here.** Installer, requirements, connecting devices, FAQ |
@@ -28,5 +30,5 @@ C4 Raven also provides TAK Server hosting, TAK networking, implementation and
 integration, and TAK training for government, defence, emergency services and
 commercial organisations.
 
-[Website](https://www.c4raven.net) · [Discord](https://discord.gg/CxwzMQChP3) ·
+[Website](https://www.c4raven.net) · [Docs](https://c4-raven.github.io) · [Discord](https://discord.gg/CxwzMQChP3) ·
 [Instagram](https://www.instagram.com/c4ravenofficial/) · support@c4raven.net
