@@ -20,9 +20,9 @@
   <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square" alt="License: GPL-3.0-or-later">
 </p>
 
-- **Free and open source:** GPL-3.0-or-later, no licence fee, no telemetry
-- **One-command install** on Ubuntu 24.04, 25.10 or 26.04 or Rocky / Alma / RHEL 9, or a fully offline bundle
-- **Secure by default:** two-factor login with an authenticator app, built-in certificate authority, certificate revocation, audit trail
+- **Free and open source:** GPL-3.0-or-later, no licence fee, no telemetry (only an install count you can turn off)
+- **One-command install** on Ubuntu 24.04, 25.10 or 26.04 or Rocky / Alma / RHEL 9, in Podman or Docker, or from a fully offline bundle
+- **Secure by default:** built-in certificate authority, certificate revocation, login lockout, audit trail, optional two-factor login with an authenticator app
 - **One-scan onboarding:** enroll ATAK and WinTAK devices with a QR code; iTAK imports a connection package
 - **Groups, data packages, missions, live map and video** from the browser
 - **Network tab:** every device and radio network on one live map, with ping and disconnect
