@@ -57,4 +57,4 @@ commercial organisations.
 [Website](https://www.c4raven.net) · [Docs](https://c4-raven.github.io) · [Plugins](https://c4-raven.github.io/plugins.html) · [Discord](https://discord.gg/CxwzMQChP3) ·
 [Instagram](https://www.instagram.com/c4ravenofficial/) · [support@c4raven.net](mailto:support@c4raven.net)
 
-<sub>Raven is built on <a href="https://github.com/brian7704/OpenTAKServer">OpenTAKServer</a> by Brian Wallen and contributors. ATAK, iTAK, WinTAK and TAK are products of the TAK Product Center; C4 Raven is not affiliated with or endorsed by it.</sub>
+<sub>Raven began as a fork of <a href="https://github.com/brian7704/OpenTAKServer">OpenTAKServer</a> by Brian Wallen and contributors, and we thank them for the foundation. C4 Raven has since rewritten and extended almost all of the code. The Federation Hub integration is C4 Raven's own work, not part of OpenTAKServer. ATAK, iTAK, WinTAK and TAK are products of the TAK Product Center; C4 Raven is not affiliated with or endorsed by it.</sub>
