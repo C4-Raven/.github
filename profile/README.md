@@ -6,11 +6,13 @@
   </picture>
 </p>
 
-<p align="center">
-  <strong>Raven is a free, open-source, self-hosted TAK (Team Awareness Kit) server.</strong><br>
-  Run your own TAK server for ATAK, iTAK, WinTAK, TAKX and other TAK clients,
-  managed from a web console, on your own Ubuntu or Rocky Linux server, with or without internet.
-</p>
+# CROW: the free, open-source TAK server by C4 Raven
+
+**CROW is a free, open-source, self-hosted TAK (Team Awareness Kit) server** made
+by C4 Raven, an Australian company. Run your own TAK server for ATAK, iTAK,
+WinTAK and TAKX on Ubuntu or Rocky Linux, managed from a web console, with or
+without internet. No TAK.gov account is needed. Some commands, file names and
+screens still say Raven: that is CROW too.
 
 <p align="center">
   <a href="https://c4-raven.github.io"><img src="https://img.shields.io/badge/docs-c4--raven.github.io-0b7285?style=flat-square" alt="Documentation"></a>
@@ -26,13 +28,15 @@
 - **One-scan onboarding:** enroll ATAK and WinTAK devices with a QR code; iTAK imports a connection package
 - **Groups, data packages, missions, live map and video** from the browser
 - **Network tab:** every device and radio network on one live map, with ping and disconnect
-- **Federation** with other Raven servers and TAK.gov TAK Servers through Federation Hub, with per-user routing
+- **Federation** with other CROW servers and TAK.gov TAK Servers through Federation Hub, with per-user routing
 
 ### Get started
 
-**[Install Raven →](https://github.com/C4-Raven/c4raven-server-setup#install)** one command on a fresh server
+**[Install CROW →](https://github.com/C4-Raven/c4raven-server-setup#install)** one command on a fresh server ([step-by-step guide](https://c4-raven.github.io/install.html))
 
-**[Documentation and user guide →](https://c4-raven.github.io)** install, user guide, compare, FAQ
+**[What is a TAK server? →](https://c4-raven.github.io/what-is-a-tak-server.html)** and the [free TAK server options](https://c4-raven.github.io/free-tak-server.html)
+
+**[Documentation and user guide →](https://c4-raven.github.io)** user guide, [comparison with other TAK servers](https://c4-raven.github.io/compare.html), [FAQ](https://c4-raven.github.io/faq.html)
 
 **[Free ATAK plugins →](https://c4-raven.github.io/plugins.html)** FPV Streamer and CROW Remote Clear, signed by TAK.gov
 
@@ -40,19 +44,19 @@
 
 | Repo | What it is |
 | --- | --- |
-| [c4raven-server-setup](https://github.com/C4-Raven/c4raven-server-setup) | **Start here.** Installers (online, `.deb`, `.rpm`, offline, containers), requirements, connecting devices, FAQ |
-| [c4raven-server](https://github.com/C4-Raven/c4raven-server) | The Raven TAK server (Python backend) |
-| [c4raven-ui](https://github.com/C4-Raven/c4raven-ui) | The Raven web console |
-| [c4raven-updater](https://github.com/C4-Raven/c4raven-updater) | Update an existing Raven server in one command |
+| [c4raven-server-setup](https://github.com/C4-Raven/c4raven-server-setup) | **Start here.** Installers (online, `.deb`, offline, containers), requirements, connecting devices, FAQ |
+| [c4raven-server](https://github.com/C4-Raven/c4raven-server) | The CROW TAK server (Python backend) |
+| [c4raven-ui](https://github.com/C4-Raven/c4raven-ui) | The CROW web console |
+| [c4raven-updater](https://github.com/C4-Raven/c4raven-updater) | Update an existing CROW server in one command |
 | [federation-hub-setup](https://github.com/C4-Raven/federation-hub-setup) | Install TAK Server Federation Hub, online or offline |
 | [c4raven-clear-plugin](https://github.com/C4-Raven/c4raven-clear-plugin) | CROW Remote Clear, the ATAK plugin to remotely clear a lost or compromised device |
 | [c4-raven.github.io](https://github.com/C4-Raven/c4-raven.github.io) | The [documentation site](https://c4-raven.github.io) and the [Plugins page](https://c4-raven.github.io/plugins.html) |
 
 ### TAK services
 
-C4 Raven also provides TAK Server hosting, TAK networking, implementation and
-integration, and TAK training for government, defence, emergency services and
-commercial organisations.
+C4 Raven, the company behind CROW, also provides TAK Server hosting, TAK
+networking, implementation and integration, and TAK training for government,
+defence, emergency services and commercial organisations.
 
 [Website](https://www.c4raven.net) · [Docs](https://c4-raven.github.io) · [Plugins](https://c4-raven.github.io/plugins.html) · [Discord](https://discord.gg/CxwzMQChP3) ·
 [Instagram](https://www.instagram.com/c4ravenofficial/) · [support@c4raven.net](mailto:support@c4raven.net)
