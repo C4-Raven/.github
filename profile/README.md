@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-# CROW: the free, open-source TAK server by C4 Raven
+# CROW: the free, self-hosted TAK server by C4 Raven
 
 **CROW is a free, open-source, self-hosted TAK (Team Awareness Kit) server** made
 by C4 Raven, an Australian company. Run your own TAK server for ATAK, iTAK,
